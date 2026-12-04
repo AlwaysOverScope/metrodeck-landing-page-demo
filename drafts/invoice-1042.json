@@ -1,0 +1,10 @@
+{
+  "invoice_id": "INV-1042",
+  "client": "XYZ Corp",
+  "line_items": [
+    { "description": "Backend API implementation (20h)", "amount_usd": 3500 },
+    { "description": "Offline sync hardening (5h)", "amount_usd": 750 }
+  ],
+  "amount_usd": 4250,
+  "status": "draft_awaiting_host_approval"
+}
